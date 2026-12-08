@@ -3,63 +3,92 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/responsive.css">
+    <link rel="stylesheet" href="./css/style.css">
     <title>Inscrire</title>
 </head>
 <body>
     
-     <section class="incription" id="incription" >
+   <section class="incription" id="incription" >
+
+           <div class="mobile-contenair">
+             <div class="hero-section">
+                <img src="../asset/image/326ded57-c5b7-4ca6-8af1-b7764a9486f3.jpg" alt="image">
+                <div class="gradient-overlay"> </div>
+            </div>
 
         <div class="form-section">
             <h1> Sign In</h1>
+            
+         
+                
+         <form action="" method="" id="formulaire">
+
+        
+                <div class="input-group">
+                    
+                     <span class="icon">  <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                        fill="#99aabb" viewBox="0 0 24 24" >
+                       <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                       <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5m0-8c1.65 0 3 1.35 3 3s-1.35 3-3 3-3-1.35-3-3 1.35-3 3-3M4 22h16c.55 0 1-.45 1-1v-1c0-3.86-3.14-7-7-7h-4c-3.86 0-7 3.14-7 7v1c0 .55.45 1 1 1m6-7h4c2.76 0 5 2.24 5 5H5c0-2.76 2.24-5 5-5"></path>
+                       </svg>
+                    </span>
+                    <input type="name" placeholder="Nom Complet" id="name" required>
+                   
+                </div>
+
+                <div class="input-group">
+                    <span class="icon"> 
+                        <svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                        fill="#99aabb" viewBox="0 0 24 24" >
+                        <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                        <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2m0 2v.51l-8 6.22-8-6.22V6zM4 18V9.04l7.39 5.74c.18.14.4.21.61.21s.43-.07.61-.21L20 9.03v8.96H4Z"></path>
+                        </svg>
+                    </span>
+                    <input type="email" placeholder="Email"  id="email">
+                </div>
+                
+                <div class="input-group">
+                   <span class="icon"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                    fill="#99aabb" viewBox="0 0 24 24" >
+                    <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                    <path d="M6 22h12c1.1 0 2-.9 2-2v-9c0-1.1-.9-2-2-2h-1V7c0-2.76-2.24-5-5-5S7 4.24 7 7v2H6c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2M9 7c0-1.65 1.35-3 3-3s3 1.35 3 3v2H9zm-3 4h12v9h-5v-2.28c.59-.35 1-.99 1-1.72 0-1.1-.9-2-2-2s-2 .9-2 2a2 2 0 0 0 1 1.72V20H6z"></path>
+                    </svg> </span>
+
+                    <input type="password" placeholder="password" id="mot-de-pass" required>
+                     
+                </div>
+
+                <div class="input-group">
+                   <span class="icon"><svg  xmlns="http://www.w3.org/2000/svg" width="24" height="24"  
+                    fill="#99aabb" viewBox="0 0 24 24" >
+                    <!--Boxicons v3.0.8 https://boxicons.com | License  https://docs.boxicons.com/free-->
+                    <path d="M6 22h12c1.1 0 2-.9 2-2v-9c0-1.1-.9-2-2-2h-1V7c0-2.76-2.24-5-5-5S7 4.24 7 7v2H6c-1.1 0-2 .9-2 2v9c0 1.1.9 2 2 2M9 7c0-1.65 1.35-3 3-3s3 1.35 3 3v2H9zm-3 4h12v9h-5v-2.28c.59-.35 1-.99 1-1.72 0-1.1-.9-2-2-2s-2 .9-2 2a2 2 0 0 0 1 1.72V20H6z"></path>
+                    </svg> </span>
+
+                    <input type="password" placeholder="confirmation" required>
+                     
+                </div>
+
                 
 
-            <form action="" method="">
-
-
-                <div class="input-group">
-                    <span class="icon"> </span>
-                    <input type="email" placeholder="Email" required>
-                </div>
-
-                <div class="input-group">
-                    <span class="icon"> </span>
-                    <input type="email" placeholder="Email" required>
-                </div>
+                <button type="submit" class="btn3">S' inscrire</button>
                 
-                <div class="input-group">
-                    <span class="icon"> </span>
-                    <input type="email" placeholder="Email" required>
-                </div>
-
-                <div class="input-group">
-                    <span class="icon"> </span>
-                    <input type="password" placeholder="Password" required>
-                </div>
-
-                <div class="forgot">
-                    <a href="#">Forgot Password</a>
-                </div>
-
-                <button type="submit" class="btn3">Sign In</button>
-                
-                <div class="signup">
-                    <p>Don't have an account <a href="#">sign up</a></p>
-                </div>
             
                 <div class="divider">
-                    <span>Or</span>
+                    <span>Ou</span>
                 </div>
 
-                <div class="social">
-                    <div class="social-icon">G</div>
-                    <div class="social-icon">f</div>
-                </div>
+               <p>Déja un compte? <a href="#">Se connecter</a></p>
         </form>
 
-    </div>
+        </div>
  
 
-     </section>
+    </section>
+   
+
+
 
 
 </body>

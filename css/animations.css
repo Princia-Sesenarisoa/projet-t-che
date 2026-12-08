@@ -1,8 +1,36 @@
-.maquette .ligne-maquette::after {
+/* .maquette .ligne-maquette::after {
   content:"";
   position:absolute;
   inset:0;
   background:linear-gradient(90deg,transparent,rgba(124,92,255,0.5),transparent);
   transform:translateX(-100%);
   animation:shine 2.4s infinite ;
+} */
+
+/* Rotation vers la gauche */
+@keyframes rotationGauche {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(-720deg);
+    }
+}
+
+/* Rotation vers la droite */
+@keyframes rotationDroite {
+    from {
+        transform: rotateY(0deg);
+    }
+    to {
+        transform: rotateY(720deg);
+    }
+}
+
+.maquette.tourne-gauche {
+    animation: rotationGauche 1.5s ease-in-out;
+}
+
+.maquette.tourne-droite {
+    animation: rotationDroite 1.5s ease-in-out;
 }
